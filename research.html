@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research projects and interests of Hao Ding.">
+  <meta name="author" content="Hao Ding">
+  <title>Research | Hao Ding</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="research">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Hao Ding<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="research.html" data-nav="research">Research</a>
+        <a href="publications.html" data-nav="publications">Publications</a>
+        <a href="experience.html" data-nav="experience">Experience</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <header class="page-heading">
+      <p class="eyebrow">Research</p>
+      <h1>Research Interests &amp; Projects</h1>
+      <p class="page-lead">
+        My research explores efficient and reliable AI computing through the co-design of emerging
+        memory devices, circuits, architectures, and system-level dataflows.
+      </p>
+    </header>
+
+    <section class="content-section">
+      <h2>Research Themes</h2>
+      <div class="theme-list">
+        <article class="theme-row">
+          <span class="theme-number">01</span>
+          <div>
+            <h3>Emerging Memory and Compute-in-Memory</h3>
+            <p>Exploring RRAM and oxide-semiconductor technologies for energy-efficient analog and digital CIM, with an emphasis on practical array and peripheral-circuit design.</p>
+          </div>
+        </article>
+        <article class="theme-row">
+          <span class="theme-number">02</span>
+          <div>
+            <h3>Reliability-Aware CIM Design</h3>
+            <p>Understanding and mitigating device variation and circuit-level non-idealities through sensing, compensation, configurable precision, and hardware–software co-design.</p>
+          </div>
+        </article>
+        <article class="theme-row">
+          <span class="theme-number">03</span>
+          <div>
+            <h3>Memory-Centric AI Architecture</h3>
+            <p>Reducing data movement and improving execution efficiency through heterogeneous memory hierarchies, recursive dataflows, and workload-aware system organization.</p>
+          </div>
+        </article>
+        <article class="theme-row">
+          <span class="theme-number">04</span>
+          <div>
+            <h3>Efficient AI Accelerator Architecture</h3>
+            <p>Designing accelerators for sparse neural networks, edge inference, and emerging sequence-model workloads, including state-space models and LLMs.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Selected Projects</h2>
+      <div class="project-list">
+        <article class="project-item">
+          <div class="project-meta"><span>RRAM · Analog CIM</span><span>2026</span></div>
+          <h3>REF-CIM — Reliability-Aware RRAM Compute-in-Memory</h3>
+          <p>A 40-nm RRAM analog CIM macro featuring configurable precision and circuit-level techniques to tolerate device non-idealities for energy-efficient edge AI inference.</p>
+          <p class="project-related">Related publication: IEEE Transactions on Circuits and Systems I, 2026.</p>
+        </article>
+        <article class="project-item">
+          <div class="project-meta"><span>Oxide Semiconductor · 2T0C</span><span>2026</span></div>
+          <h3>OS-CIM — Oxide-Semiconductor Compute-in-Memory</h3>
+          <p>An IZO-based 2T0C compute-in-memory array that explores adaptive read-voltage boosting for energy-efficient edge AI, leveraging oxide-semiconductor device characteristics.</p>
+          <p class="project-related">Related publication: ISCAS 2026.</p>
+        </article>
+        <article class="project-item">
+          <div class="project-meta"><span>Hardware–Software Co-design · Reliability</span><span>2025–2026</span></div>
+          <h3>RESIST — Reliability-Aware Deployment Framework</h3>
+          <p>A hardware–software co-designed framework for system-level tolerance of memristor-based CIM non-idealities, validated using measurements from real RRAM chips.</p>
+          <p class="project-related">Research focus: robust mapping, quantization, and deployment under device and circuit variations.</p>
+        </article>
+        <article class="project-item">
+          <div class="project-meta"><span>RRAM · Digital CIM · Sparsity</span><span>2025</span></div>
+          <h3>SA-CIM — Sparsity-Aware RRAM Digital CIM</h3>
+          <p>A 28-nm, 16-Mb RRAM-based digital CIM macro and dataflow co-design that exploits workload sparsity to improve array utilization and energy efficiency for edge AI.</p>
+          <p class="project-related">Related publication: ISCAS 2025.</p>
+        </article>
+        <article class="project-item">
+          <div class="project-meta"><span>Memory-Centric Architecture · SSM</span><span>2026</span></div>
+          <h3>HEMERA — Recursive Dataflow for Edge SSM Inference</h3>
+          <p>A heterogeneous memory-centric accelerator architecture that uses recursive dataflow and pipelined execution to improve the efficiency of state-space-duality model inference under edge constraints.</p>
+          <p class="project-related">Related publication: ICCAD 2026 · <a href="https://arxiv.org/abs/2607.22022" target="_blank" rel="noopener noreferrer">arXiv preprint</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section closing-note">
+      <p>These projects reflect a broader goal: connecting device-level characteristics with circuit design and system architecture to build practical, efficient, and reliable AI hardware.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span data-current-year>2026</span> Hao Ding</span>
+      <span>Built with HTML, CSS &amp; GitHub Pages</span>
+    </div>
+  </footer>
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

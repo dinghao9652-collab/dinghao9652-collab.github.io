@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Hao Ding monogram">
+  <rect width="320" height="320" rx="160" fill="#edf2f6"/>
+  <circle cx="160" cy="160" r="146" fill="none" stroke="#d5e0e9" stroke-width="2"/>
+  <text x="160" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-6" fill="#244f78">HD</text>
+</svg>
