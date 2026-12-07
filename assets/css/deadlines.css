@@ -1,0 +1,265 @@
+.deadline-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 8px;
+}
+
+.deadline-filters button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 7px 13px;
+  background: #fff;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.deadline-filters button:hover,
+.deadline-filters button.is-active {
+  color: var(--accent);
+  border-color: #afc4d7;
+  background: var(--accent-soft);
+}
+
+.deadline-summary {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.deadline-section {
+  margin-top: 30px;
+}
+
+.deadline-section h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.deadline-list {
+  border-top: 1px solid var(--line);
+}
+
+.deadline-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.deadline-name {
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.deadline-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-left: 8px;
+}
+
+.conference-tag {
+  display: inline-block;
+  border-radius: 4px;
+  background: #f1f4f7;
+  padding: 1px 7px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.tag-architecture {
+  color: #315d87;
+  background: #edf3f9;
+}
+
+.tag-eda {
+  color: #765497;
+  background: #f3eff8;
+}
+
+.tag-circuits {
+  color: #36745f;
+  background: #edf6f1;
+}
+
+.tag-devices {
+  color: #8b692f;
+  background: #f8f3e8;
+}
+
+.deadline-event {
+  margin-top: 5px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.deadline-date {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.deadline-count {
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.deadline-count.urgent {
+  color: #b91c1c;
+}
+
+.deadline-status {
+  text-align: right;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.deadline-estimated {
+  color: #b7791f;
+}
+
+.deadline-note {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.deadline-archive summary {
+  cursor: pointer;
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 680px) {
+  .deadline-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .deadline-count,
+  .deadline-status {
+    text-align: left;
+  }
+
+  .deadline-tags {
+    display: flex;
+    margin: 5px 0 0;
+  }
+
+  .deadline-filters button {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+}
+
+/* ==========================================
+   Conference Tier Filters
+   ========================================== */
+
+.deadline-filters {
+  flex-direction: column;
+  gap: 12px;
+}
+
+.deadline-filter-group {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.deadline-filter-label {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.deadline-filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Conference tier labels */
+
+.tier-top {
+  background: #fbf3df;
+  color: #9c741b;
+  font-weight: 700;
+}
+
+.tier-major {
+  background: #eaf1fa;
+  color: #376ba3;
+  font-weight: 650;
+}
+
+.tier-general {
+  background: #f0f2f4;
+  color: #6b7280;
+}
+
+@media (max-width: 680px) {
+  .deadline-filter-group {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .deadline-filter-options {
+    gap: 6px;
+  }
+}
+
+/* ==========================================
+   Grouped Conference Deadlines
+   ========================================== */
+
+.conference-deadline-group {
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.conference-group-heading {
+  margin-bottom: 8px;
+}
+
+.conference-deadline-group .conference-event-row {
+  padding: 9px 0;
+  border-bottom: none;
+}
+
+.conference-deadline-group .conference-event-row
++ .conference-event-row {
+  border-top: 1px dashed var(--line);
+}
+
+.conference-event-row .deadline-event {
+  margin-top: 0;
+}
+
+.conference-event-row .deadline-count {
+  font-size: 18px;
+}
+
+@media (max-width: 680px) {
+
+  .conference-deadline-group {
+    padding: 16px 0;
+  }
+
+  .conference-event-row {
+    gap: 5px;
+  }
+
+  .conference-event-row .deadline-count {
+    font-size: 17px;
+  }
+}

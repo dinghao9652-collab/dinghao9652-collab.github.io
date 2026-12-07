@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Academic conference deadline tracker.">
+
+  <title>Deadlines | Hao Ding</title>
+
+  <link rel="icon" href="assets/img/favicon.svg"
+        type="image/svg+xml">
+
+  <link rel="stylesheet"
+        href="assets/css/style.css?v=20261207110406332">
+
+  <link rel="stylesheet"
+        href="assets/css/deadlines.css?v=20261207113122740">
+</head>
+
+<body data-page="deadlines">
+
+  <header class="site-header">
+  <div class="container nav-wrap">
+
+    <a class="brand" href="index.html"
+       aria-label="Hao Ding - Home">Oops, You Found Me! &#128075;</a>
+
+    <button class="menu-toggle" type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="experience.html" data-nav="experience">Experience</a>
+      <a href="publications.html" data-nav="publications">Publications</a>
+      <a href="deadlines.html" data-nav="deadlines">Deadlines</a>
+    </nav>
+
+  </div>
+</header>
+
+  <main class="container main-content">
+
+    <header class="page-heading">
+      <h1>Conference Deadlines</h1>
+      <p class="page-lead">
+        A personal tracker of academic conferences in
+        computer architecture, electronic design automation,
+        solid-state circuits, and semiconductor devices.
+      </p>
+    </header>
+
+    <div id="conference-filters"
+         class="deadline-filters"
+         role="group"
+         aria-label="Conference categories"></div>
+
+    <p id="conference-summary"
+       class="deadline-summary"></p>
+
+    <section class="deadline-section">
+      <h2>Upcoming Deadlines</h2>
+      <div id="upcoming-list" class="deadline-list"></div>
+    </section>
+
+    <section class="deadline-section">
+      <h2>Dates to Be Updated</h2>
+      <div id="pending-list" class="deadline-list"></div>
+    </section>
+
+    <section class="deadline-section">
+      <details class="deadline-archive">
+        <summary>Past Deadlines</summary>
+        <div id="past-list" class="deadline-list"></div>
+      </details>
+    </section>
+
+    <p class="deadline-note">
+      Estimated dates are based on previous conference
+      editions and are not official deadlines.
+      When an exact hour is unavailable, 12:00 AoE (UTC-12) is used as an assumed planning target, not an official deadline.
+      Please refer to official conference websites.
+    </p>
+
+    <p class="deadline-note">
+      Deadline data last checked:
+      <span id="last-checked">Not specified</span>
+    </p>
+
+    <p class="deadline-note">
+      Conference tiers reflect my personal assessment
+      of academic prominence within the respective
+      research communities and do not represent
+      an official ranking.
+    </p>
+
+    <noscript>
+      JavaScript is required to display the deadline tracker.
+    </noscript>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span data-current-year>2026</span> Hao Ding</span>
+      <span>Built with HTML, CSS &amp; GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=20261207110406332"></script>
+  <script src="assets/js/conference-catalog.js?v=20261207112602463"></script>
+  <script src="assets/js/deadlines-data.js?v=20261207111739316"></script>
+  <script src="assets/js/deadlines-board.js?v=20261207113122740"></script>
+
+</body>
+</html>

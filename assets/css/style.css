@@ -546,3 +546,14 @@ a:hover { color: #163754; }
     width: calc(100% - 34px);
   }
 }
+
+/* Align the first content section with the sidebar */
+.home-main > .content-section:first-child {
+  padding-top: 10px;
+}
+
+@media (max-width: 760px) {
+  .home-main > .content-section:first-child {
+    padding-top: 0;
+  }
+}
